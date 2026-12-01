@@ -4,7 +4,7 @@
   --color-base: hsl(220, 20%, 5%);
   --color-text: hsl(220, 20%, 20%);
   --color-dim: hsl(220, 20%, 30%);
-  --color-link: var(--color-base);
+  --color-link: var(--color-primary);
   --color-link-hover: var(--color-dim);
   --color-line: hsl(220, 20%, 90%);
   --color-background: hsl(220, 20%, 100%);

@@ -20,6 +20,10 @@
   & [aria-current="page"] {
     text-decoration: none;
   }
+
+  a {
+    color: inherit;
+  }
 }
 
 .navbar-search {

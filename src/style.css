@@ -43,4 +43,9 @@ body {
   /* Pagefind */
   --pf-text: var(--color-text);
   --pf-background: var(--color-highlight);
+  --pf-border: var(--color-line);
+  --pf-border-focus: var(--color-primary);
+  --pf-outline-focus: var(--color-primary);
+  --pf-border-radius: var(--border-radius);
+  --pf-font: var(--font-family-ui);
 }

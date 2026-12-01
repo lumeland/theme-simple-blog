@@ -8,6 +8,10 @@
   margin: 0 0 0.2em;
   text-wrap: balance;
   color: var(--color-base);
+
+  a {
+    color: inherit;
+  }
 }
 
 .post-details {

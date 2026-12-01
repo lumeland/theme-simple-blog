@@ -43,6 +43,9 @@ main {
 
 a {
   color: var(--color-link);
+  text-underline-offset: .25em;
+  text-decoration-thickness: 1px;
+  text-decoration-color: alpha(from currentColor / 0.6);
 
   &:hover {
     text-decoration: none;
